@@ -35,3 +35,7 @@ This project analyses sales data to identify revenue trends, product performance
 
 ## Objective
 The objective of this project was to practise data cleaning, formula-based calculations, data summarisation, and dashboard creation to derive meaningful business insights from sales data.
+
+## Dashboard Preview
+
+![Sales Performance Dashboard](Dashboard.png)
